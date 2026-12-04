@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "appId": "estiron",
+  "updatedAt": "2026-12-04T21:29:19.687Z",
+  "platforms": {
+    "ios": {
+      "minVersion": "1.1.0",
+      "latestVersion": "1.1.0",
+      "storeUrl": "https://apps.apple.com/app/id6840751141",
+      "softPrompt": true,
+      "releaseNotesRef": "1.1.0"
+    }
+  }
+}
